@@ -60,6 +60,9 @@
 <meta name="twitter:image" content="https://www.atelieprorose.com.br/imagens/imagem-compartilhamento.jpg">
 
 
+  <link rel="preload" as="style" href="css/production.css">
+  <link rel="preload" as="image" imagesrcset="imagens/imagem-principal-800.webp 800w, imagens/imagem-principal.webp 1400w" imagesizes="(max-width: 620px) 100vw, (max-width: 1050px) 620px, 690px" fetchpriority="high">
+
   <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,14 +74,7 @@
   <link rel="icon" href="imagens/favicon-landing-page.png" type="image/png" sizes="192x192">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/header.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/sections.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/production.css">
   
 
   <!-- Dados estruturados - Ateliê Pro Rose -->
@@ -134,7 +130,7 @@
     <div class="container header-inner">
 
       <a class="brand" href="#inicio" aria-label="Ateliê Pro Rose - início">
-        <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600">
+        <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600" srcset="imagens/logo-principal-256.webp 256w, imagens/logo-principal-480.webp 480w, imagens/logo-principal-720.webp 720w, imagens/logo-principal.webp 900w" sizes="(max-width: 850px) 125px, 125px">
       </a>
 
       <button
@@ -285,7 +281,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-professores.webp" alt="Imagem de professores" width="403" height="420" loading="lazy" decoding="async">
+              <img src="imagens/card-professores.webp" alt="Imagem de professores" width="403" height="420" loading="lazy" decoding="async" srcset="imagens/card-professores-192.webp 192w, imagens/card-professores-288.webp 288w, imagens/card-professores.webp 403w" sizes="(max-width: 620px) 82px, 140px">
             </div>
             <h3>Professores</h3>
             <p>Recursos lúdicos prontos para suas aulas ficarem ainda mais especiais.</p>
@@ -293,7 +289,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-pais.webp" alt="Imagem de pais e filhos" width="403" height="420" loading="lazy" decoding="async">
+              <img src="imagens/card-pais.webp" alt="Imagem de pais e filhos" width="403" height="420" loading="lazy" decoding="async" srcset="imagens/card-pais-192.webp 192w, imagens/card-pais-288.webp 288w, imagens/card-pais.webp 403w" sizes="(max-width: 620px) 82px, 140px">
             </div>
             <h3>Pais</h3>
             <p>Atividades criativas para aprender brincando em casa com amor.</p>
@@ -301,7 +297,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-escola.webp" alt="Imagem de escola" width="403" height="420" loading="lazy" decoding="async">
+              <img src="imagens/card-escola.webp" alt="Imagem de escola" width="403" height="420" loading="lazy" decoding="async" srcset="imagens/card-escola-192.webp 192w, imagens/card-escola-288.webp 288w, imagens/card-escola.webp 403w" sizes="(max-width: 620px) 82px, 140px">
             </div>
             <h3>Escolas</h3>
             <p>Decorações, painéis e kits que transformam ambientes escolares.</p>
@@ -309,7 +305,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-coordenadora.webp" alt="Imagem de coordenadora" width="403" height="420" loading="lazy" decoding="async">
+              <img src="imagens/card-coordenadora.webp" alt="Imagem de coordenadora" width="403" height="420" loading="lazy" decoding="async" srcset="imagens/card-coordenadora-192.webp 192w, imagens/card-coordenadora-288.webp 288w, imagens/card-coordenadora.webp 403w" sizes="(max-width: 620px) 82px, 140px">
             </div>
             <h3>Coordenadoras</h3>
             <p>Projetos pedagógicos com qualidade, capricho e propósito.</p>
@@ -338,7 +334,7 @@
                 src="imagens/painel-editado-5.webp"
                 alt="Painel Bem-vindos artesanal em E.V.A."
                 loading="lazy"
-                decoding="async" width="1024" height="1024">
+                decoding="async" width="1024" height="1024" srcset="imagens/painel-editado-5-360.webp 360w, imagens/painel-editado-5-540.webp 540w, imagens/painel-editado-5-720.webp 720w, imagens/painel-editado-5.webp 1024w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
             </div>
             <div class="product-info">
               <h3>Painel Bem-vindos</h3>
@@ -359,7 +355,7 @@
                 src="imagens/calendario-editado.webp"
                 alt="Painel Calendário artesanal em E.V.A."
                 loading="lazy"
-                decoding="async" width="1024" height="1024">
+                decoding="async" width="1024" height="1024" srcset="imagens/calendario-editado-360.webp 360w, imagens/calendario-editado-540.webp 540w, imagens/calendario-editado-720.webp 720w, imagens/calendario-editado.webp 1024w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
             </div>
             <div class="product-info">
               <h3>Painel Calendário</h3>
@@ -380,7 +376,7 @@
                 src="imagens/alfabeto-1-editado.webp"
                 alt="Kit Alfabeto Ilustrado artesanal em E.V.A."
                 loading="lazy"
-                decoding="async" width="1024" height="1024">
+                decoding="async" width="1024" height="1024" srcset="imagens/alfabeto-1-editado-360.webp 360w, imagens/alfabeto-1-editado-540.webp 540w, imagens/alfabeto-1-editado-720.webp 720w, imagens/alfabeto-1-editado.webp 1024w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
             </div>
             <div class="product-info">
               <h3>Kit Alfabeto Ilustrado</h3>
@@ -401,7 +397,7 @@
                 src="imagens/formatura-editado-2.webp"
                 alt="Lembrancinhas artesanais em E.V.A."
                 loading="lazy"
-                decoding="async" width="1024" height="1024">
+                decoding="async" width="1024" height="1024" srcset="imagens/formatura-editado-2-360.webp 360w, imagens/formatura-editado-2-540.webp 540w, imagens/formatura-editado-2-720.webp 720w, imagens/formatura-editado-2.webp 1024w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
             </div>
             <div class="product-info">
               <h3>Lembrancinhas</h3>
@@ -626,7 +622,7 @@
         </div>
 
         <div class="meaning-image image-placeholder">
-          <img src="imagens/logo-principal.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+          <img src="imagens/logo-principal.webp" alt="" width="900" height="600" loading="lazy" decoding="async" srcset="imagens/logo-principal-256.webp 256w, imagens/logo-principal-480.webp 480w, imagens/logo-principal-720.webp 720w, imagens/logo-principal.webp 900w" sizes="(max-width: 620px) 90vw, 520px">
         </div>
 
       </div>
@@ -642,7 +638,7 @@
               src="imagens/perfil-tesoura-eva.webp"
               alt="Rose, criadora do Ateliê Pro Rose, trabalhando com materiais em E.V.A."
               loading="lazy"
-              decoding="async" width="694" height="900">
+              decoding="async" width="694" height="900" srcset="imagens/perfil-tesoura-eva-400.webp 400w, imagens/perfil-tesoura-eva-560.webp 560w, imagens/perfil-tesoura-eva.webp 694w" sizes="(max-width: 620px) 90vw, 440px">
           </div>
         </div>
 
@@ -884,7 +880,7 @@
               src="imagens/lata-boneca-editado.webp"
               alt="Trabalho artesanal do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async" width="900" height="900">
+              decoding="async" width="900" height="900" srcset="imagens/lata-boneca-editado-360.webp 360w, imagens/lata-boneca-editado-540.webp 540w, imagens/lata-boneca-editado-720.webp 720w, imagens/lata-boneca-editado.webp 900w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
           </div>
 
           <div class="social-image image-placeholder">
@@ -892,7 +888,7 @@
               src="imagens/boneca-editado.webp"
               alt="Peça artesanal em E.V.A. do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async" width="900" height="900">
+              decoding="async" width="900" height="900" srcset="imagens/boneca-editado-360.webp 360w, imagens/boneca-editado-540.webp 540w, imagens/boneca-editado-720.webp 720w, imagens/boneca-editado.webp 900w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
           </div>
 
           <div class="social-image image-placeholder">
@@ -900,7 +896,7 @@
               src="imagens/melancia-editado.webp"
               alt="Material educativo artesanal de melancia"
               loading="lazy"
-              decoding="async" width="900" height="900">
+              decoding="async" width="900" height="900" srcset="imagens/melancia-editado-360.webp 360w, imagens/melancia-editado-540.webp 540w, imagens/melancia-editado-720.webp 720w, imagens/melancia-editado.webp 900w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
           </div>
 
           <div class="social-image image-placeholder">
@@ -908,7 +904,7 @@
               src="imagens/galo-editado-2.webp"
               alt="Criação artesanal em E.V.A. do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async" width="900" height="900">
+              decoding="async" width="900" height="900" srcset="imagens/galo-editado-2-360.webp 360w, imagens/galo-editado-2-540.webp 540w, imagens/galo-editado-2-720.webp 720w, imagens/galo-editado-2.webp 900w" sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 1050px) 45vw, 280px">
           </div>
 
         </div>
@@ -920,7 +916,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src="imagens/favicon-instagram-16x16.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+            <img src="imagens/favicon-instagram.png" alt="" width="16" height="16" loading="lazy" decoding="async">
             Seguir no Instagram ♥
           </a>
         </div>
@@ -941,7 +937,7 @@
       <div class="footer-brand">
 
         <a class="brand" href="#inicio">
-          <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600" loading="lazy" decoding="async">
+          <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600" loading="lazy" decoding="async" srcset="imagens/logo-principal-256.webp 256w, imagens/logo-principal-480.webp 480w, imagens/logo-principal-720.webp 720w, imagens/logo-principal.webp 900w" sizes="(max-width: 850px) 125px, 125px">
         </a>
 
         <p>
@@ -992,7 +988,7 @@
           rel="noopener noreferrer"
           class="footer-whatsapp"
         >
-          <img src="imagens/favicon-whatsapp-16x16.png" alt="" width="16" height="16" loading="lazy" decoding="async">
+          <img src="imagens/favicon-whatsapp.png" alt="" width="16" height="16" loading="lazy" decoding="async">
           <span>(14) 99709-0334</span>
         </a>
 
