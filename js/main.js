@@ -51,7 +51,7 @@
 
       window.dataLayer.push({
         event: "clique_whatsapp",
-        link_url: url,
+        link_url: new URL(url).origin + new URL(url).pathname,
         link_text: link.textContent.trim()
       });
 
@@ -63,7 +63,7 @@
 
       window.dataLayer.push({
         event: "clique_instagram",
-        link_url: url,
+        link_url: new URL(url).origin + new URL(url).pathname,
         link_text: link.textContent.trim()
       });
     }
@@ -346,39 +346,45 @@
   ========================================= */
 
   const catalogProducts = [
-    { name: "Kit de Animais em E.V.A.", image: "imagens/catalogo/Produto-1.jpg" },
-    { name: "Violão Musical em E.V.A.", image: "imagens/catalogo/Produto-2.jpg" },
-    { name: "Porta-Lápis Divertido", image: "imagens/catalogo/Produto-3.jpg" },
-    { name: "Bolsinhas de Lembrancinhas", image: "imagens/catalogo/Produto-4.jpg" },
-    { name: "Frutinhas Divertidas", image: "imagens/catalogo/Produto-5.jpg" },
-    { name: "Boneca Decorativa em E.V.A.", image: "imagens/catalogo/Produto-6.jpg" },
-    { name: "Plaquinha Bem-vindos", image: "imagens/catalogo/Produto-7.jpg" },
-    { name: "Kit de Recursos com Girafinha", image: "imagens/catalogo/Produto-8.jpg" },
-    { name: "Caderninhos Decorados", image: "imagens/catalogo/Produto-9.jpg" },
-    { name: "Caderno Corujinha", image: "imagens/catalogo/Produto-10.jpg" },
-    { name: "Chaveiro Flor Personalizado", image: "imagens/catalogo/Produto-11.jpg" },
-    { name: "Kit Alfabeto em E.V.A.", image: "imagens/catalogo/Produto-12.jpg" },
-    { name: "Caixa das Descobertas pelo Tato", image: "imagens/catalogo/Produto-13.jpg" },
-    { name: "Kit Dia dos Pais", image: "imagens/catalogo/Produto-14.jpg" },
-    { name: "Tabuada em E.V.A.", image: "imagens/catalogo/Produto-15.jpg" },
-    { name: "Caneta Decorada", image: "imagens/catalogo/Produto-16.jpg" },
-    { name: "Bonequinha em E.V.A.", image: "imagens/catalogo/Produto-17.jpg" },
-    { name: "Painel de Parabéns", image: "imagens/catalogo/Produto-18.jpg" },
-    { name: "Cadernos Personalizados — A Leoa Lívia", image: "imagens/catalogo/Produto-19.jpg" },
-    { name: "Maleta da Leitura", image: "imagens/catalogo/Produto-20.jpg" },
-    { name: "Jogo da Melancia — Formação de Palavras", image: "imagens/catalogo/Produto-21.jpg" },
-    { name: "Caixa da Calma — Descobrindo Texturas", image: "imagens/catalogo/Produto-22.jpg" }
+    { name: "Kit de Animais em E.V.A.", image: "imagens/catalogo/Produto-1.webp" },
+    { name: "Violão Musical em E.V.A.", image: "imagens/catalogo/Produto-2.webp" },
+    { name: "Porta-Lápis Divertido", image: "imagens/catalogo/Produto-3.webp" },
+    { name: "Bolsinhas de Lembrancinhas", image: "imagens/catalogo/Produto-4.webp" },
+    { name: "Frutinhas Divertidas", image: "imagens/catalogo/Produto-5.webp" },
+    { name: "Boneca Decorativa em E.V.A.", image: "imagens/catalogo/Produto-6.webp" },
+    { name: "Plaquinha Bem-vindos", image: "imagens/catalogo/Produto-7.webp" },
+    { name: "Kit de Recursos com Girafinha", image: "imagens/catalogo/Produto-8.webp" },
+    { name: "Caderninhos Decorados", image: "imagens/catalogo/Produto-9.webp" },
+    { name: "Caderno Corujinha", image: "imagens/catalogo/Produto-10.webp" },
+    { name: "Chaveiro Flor Personalizado", image: "imagens/catalogo/Produto-11.webp" },
+    { name: "Kit Alfabeto em E.V.A.", image: "imagens/catalogo/Produto-12.webp" },
+    { name: "Caixa das Descobertas pelo Tato", image: "imagens/catalogo/Produto-13.webp" },
+    { name: "Kit Dia dos Pais", image: "imagens/catalogo/Produto-14.webp" },
+    { name: "Tabuada em E.V.A.", image: "imagens/catalogo/Produto-15.webp" },
+    { name: "Caneta Decorada", image: "imagens/catalogo/Produto-16.webp" },
+    { name: "Bonequinha em E.V.A.", image: "imagens/catalogo/Produto-17.webp" },
+    { name: "Painel de Parabéns", image: "imagens/catalogo/Produto-18.webp" },
+    { name: "Cadernos Personalizados — A Leoa Lívia", image: "imagens/catalogo/Produto-19.webp" },
+    { name: "Maleta da Leitura", image: "imagens/catalogo/Produto-20.webp" },
+    { name: "Jogo da Melancia — Formação de Palavras", image: "imagens/catalogo/Produto-21.webp" },
+    { name: "Caixa da Calma — Descobrindo Texturas", image: "imagens/catalogo/Produto-22.webp" }
   ];
 
   // Gera os cards do catálogo
-  if (catalogGrid) {
+  const buildCatalog = () => {
+    if (!catalogGrid || catalogGrid.childElementCount) return;
     catalogProducts.forEach((product, index) => {
       const card = document.createElement("article");
       card.className = "catalog-product-card";
 
       const image = document.createElement("img");
 
-      image.src = product.image;
+      image.src = product.image.replace(".webp", "-thumb.webp");
+      image.width = 400;
+      image.height = 400;
+      image.tabIndex = 0;
+      image.setAttribute("role", "button");
+      image.setAttribute("aria-label", `Ver ${product.name}`);
       image.alt = product.name;
       image.loading = "lazy";
       image.decoding = "async";
@@ -434,7 +440,7 @@
     catalogViewer.setAttribute("aria-hidden", "true");
 
     if (viewerImage) {
-      viewerImage.src = "";
+      viewerImage.removeAttribute("src");
     }
 
     updateBodyScroll();
@@ -474,6 +480,14 @@
     });
   }
 
+  catalogGrid?.addEventListener("keydown", (event) => {
+    const image = event.target.closest("img[data-catalog-index]");
+    if (image && (event.key === "Enter" || event.key === " ")) {
+      event.preventDefault();
+      openViewer(Number(image.dataset.catalogIndex));
+    }
+  });
+
   // Navegação do visualizador
   if (viewerNext) {
     viewerNext.addEventListener("click", nextViewerImage);
@@ -495,6 +509,7 @@
   const openCatalog = () => {
     if (!catalogModal) return;
 
+    buildCatalog();
     catalogModal.classList.add("is-open");
     catalogModal.setAttribute("aria-hidden", "false");
 

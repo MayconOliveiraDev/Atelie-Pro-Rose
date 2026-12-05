@@ -33,7 +33,7 @@
 <link rel="canonical" href="https://www.atelieprorose.com.br/">
 
 <!-- Open Graph: compartilhamento -->
-<meta property="og:title" content="Ateliê Pro Rose | Materiais Pedagógicos em E.V.A.">
+<meta property="og:title" content="Ateliê Pro Rose | Materiais Pedagógicos em EVA em Taguaí-SP">
 <meta
   property="og:description"
   content="Materiais pedagógicos em E.V.A. feitos artesanalmente com carinho, criatividade e propósito."
@@ -44,7 +44,7 @@
 <meta property="og:site_name" content="Ateliê Pro Rose">
 <meta property="og:image" content="https://www.atelieprorose.com.br/imagens/imagem-compartilhamento.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="628">
 <meta
   property="og:image:alt"
   content="Produtos pedagógicos artesanais em E.V.A. do Ateliê Pro Rose"
@@ -68,10 +68,17 @@
     rel="stylesheet"
   >
 
-  <link rel="shortcut icon" href="imagens/favicon-landing-page.png" type="image/x-icon">
+  <link rel="icon" href="imagens/favicon-landing-page.png" type="image/png" sizes="192x192">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
   
 
   <!-- Dados estruturados - Ateliê Pro Rose -->
@@ -79,6 +86,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.atelieprorose.com.br/#organization",
+    "logo": "https://www.atelieprorose.com.br/imagens/logo-principal.webp",
     "name": "Ateliê Pro Rose",
     "url": "https://www.atelieprorose.com.br/",
     "description": "Ateliê especializado na produção artesanal de materiais pedagógicos e educativos em EVA.",
@@ -96,6 +105,19 @@
   }
   </script>
 
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.atelieprorose.com.br/#website",
+  "url": "https://www.atelieprorose.com.br/",
+  "name": "Ateliê Pro Rose",
+  "inLanguage": "pt-BR",
+  "publisher": {
+    "@id": "https://www.atelieprorose.com.br/#organization"
+  }
+}
+  </script>
 </head>
 
 <body>
@@ -112,7 +134,7 @@
     <div class="container header-inner">
 
       <a class="brand" href="#inicio" aria-label="Ateliê Pro Rose - início">
-        <img src="imagens/logo-principal.png" alt="Ateliê Pro Rose">
+        <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600">
       </a>
 
       <button
@@ -227,12 +249,11 @@
             <div class="hero-art-glow"></div>
 
             <img
-              src="imagens/imagem-principal.png"
+              src="imagens/imagem-principal.webp"
               alt="Materiais pedagógicos criativos do Ateliê Pro Rose"
               class="hero-main-image"
               fetchpriority="high"
-              decoding="async"
-            >
+              decoding="async" width="1400" height="788" srcset="imagens/imagem-principal-800.webp 800w, imagens/imagem-principal.webp 1400w" sizes="(max-width: 620px) 100vw, (max-width: 1050px) 620px, 690px">
 
             <!-- ELEMENTOS DECORATIVOS -->
             <span class="hero-floating hero-floating--star" aria-hidden="true">★</span>
@@ -264,7 +285,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-professores.png" alt="Imagem de professores">
+              <img src="imagens/card-professores.webp" alt="Imagem de professores" width="403" height="420" loading="lazy" decoding="async">
             </div>
             <h3>Professores</h3>
             <p>Recursos lúdicos prontos para suas aulas ficarem ainda mais especiais.</p>
@@ -272,7 +293,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-pais.png" alt="Imagem de pais e filhos">
+              <img src="imagens/card-pais.webp" alt="Imagem de pais e filhos" width="403" height="420" loading="lazy" decoding="async">
             </div>
             <h3>Pais</h3>
             <p>Atividades criativas para aprender brincando em casa com amor.</p>
@@ -280,7 +301,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-escola.png" alt="Imagem de escola">
+              <img src="imagens/card-escola.webp" alt="Imagem de escola" width="403" height="420" loading="lazy" decoding="async">
             </div>
             <h3>Escolas</h3>
             <p>Decorações, painéis e kits que transformam ambientes escolares.</p>
@@ -288,7 +309,7 @@
 
           <article class="audience-card">
             <div class="card-illustration" aria-hidden="true">
-              <img src="imagens/card-coordenadora.png" alt="Imagem de coordenadora">
+              <img src="imagens/card-coordenadora.webp" alt="Imagem de coordenadora" width="403" height="420" loading="lazy" decoding="async">
             </div>
             <h3>Coordenadoras</h3>
             <p>Projetos pedagógicos com qualidade, capricho e propósito.</p>
@@ -314,11 +335,10 @@
           <article class="product-card" data-category="paineis">
             <div class="product-image image-placeholder">
               <img
-                src="imagens/painel-editado-5.jpg"
+                src="imagens/painel-editado-5.webp"
                 alt="Painel Bem-vindos artesanal em E.V.A."
                 loading="lazy"
-                decoding="async"
-              >
+                decoding="async" width="1024" height="1024">
             </div>
             <div class="product-info">
               <h3>Painel Bem-vindos</h3>
@@ -336,11 +356,10 @@
           <article class="product-card" data-category="recursos">
             <div class="product-image image-placeholder">
               <img
-                src="imagens/calendario-editado.jpg"
+                src="imagens/calendario-editado.webp"
                 alt="Painel Calendário artesanal em E.V.A."
                 loading="lazy"
-                decoding="async"
-              >
+                decoding="async" width="1024" height="1024">
             </div>
             <div class="product-info">
               <h3>Painel Calendário</h3>
@@ -358,11 +377,10 @@
           <article class="product-card" data-category="recursos">
             <div class="product-image image-placeholder">
               <img
-                src="imagens/alfabeto-1-editado.jpg"
+                src="imagens/alfabeto-1-editado.webp"
                 alt="Kit Alfabeto Ilustrado artesanal em E.V.A."
                 loading="lazy"
-                decoding="async"
-              >
+                decoding="async" width="1024" height="1024">
             </div>
             <div class="product-info">
               <h3>Kit Alfabeto Ilustrado</h3>
@@ -380,11 +398,10 @@
           <article class="product-card" data-category="lembrancinhas">
             <div class="product-image image-placeholder">
               <img
-                src="imagens/formatura-editado-2.jpg"
+                src="imagens/formatura-editado-2.webp"
                 alt="Lembrancinhas artesanais em E.V.A."
                 loading="lazy"
-                decoding="async"
-              >
+                decoding="async" width="1024" height="1024">
             </div>
             <div class="product-info">
               <h3>Lembrancinhas</h3>
@@ -436,7 +453,7 @@
         </button>
 
         <div class="product-modal-image">
-          <img id="modal-product-image" src="" alt="">
+          <img id="modal-product-image" alt="">
 
           <button
             class="product-zoom-btn"
@@ -537,7 +554,7 @@
         </button>
 
         <div class="catalog-viewer-image">
-          <img id="catalog-viewer-image" src="" alt="">
+          <img id="catalog-viewer-image" alt="">
         </div>
 
         <button
@@ -609,7 +626,7 @@
         </div>
 
         <div class="meaning-image image-placeholder">
-          <img src="imagens/logo-principal.png" alt="">
+          <img src="imagens/logo-principal.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
         </div>
 
       </div>
@@ -622,11 +639,10 @@
         <div class="about-rose-image">
           <div class="about-rose-placeholder">
             <img
-              src="imagens/perfil-tesoura-eva.jpeg"
+              src="imagens/perfil-tesoura-eva.webp"
               alt="Rose, criadora do Ateliê Pro Rose, trabalhando com materiais em E.V.A."
               loading="lazy"
-              decoding="async"
-            >
+              decoding="async" width="694" height="900">
           </div>
         </div>
 
@@ -865,38 +881,34 @@
 
           <div class="social-image image-placeholder">
             <img
-              src="imagens/lata-boneca-editado.jpg"
+              src="imagens/lata-boneca-editado.webp"
               alt="Trabalho artesanal do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async"
-            >
+              decoding="async" width="900" height="900">
           </div>
 
           <div class="social-image image-placeholder">
             <img
-              src="imagens/boneca-editado.jpg"
+              src="imagens/boneca-editado.webp"
               alt="Peça artesanal em E.V.A. do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async"
-            >
+              decoding="async" width="900" height="900">
           </div>
 
           <div class="social-image image-placeholder">
             <img
-              src="imagens/melancia-editado.jpg"
+              src="imagens/melancia-editado.webp"
               alt="Material educativo artesanal de melancia"
               loading="lazy"
-              decoding="async"
-            >
+              decoding="async" width="900" height="900">
           </div>
 
           <div class="social-image image-placeholder">
             <img
-              src="imagens/galo-editado-2.jpeg"
+              src="imagens/galo-editado-2.webp"
               alt="Criação artesanal em E.V.A. do Ateliê Pro Rose"
               loading="lazy"
-              decoding="async"
-            >
+              decoding="async" width="900" height="900">
           </div>
 
         </div>
@@ -908,7 +920,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src="imagens/favicon-instagram-16x16.png" alt="">
+            <img src="imagens/favicon-instagram-16x16.png" alt="" width="16" height="16" loading="lazy" decoding="async">
             Seguir no Instagram ♥
           </a>
         </div>
@@ -929,7 +941,7 @@
       <div class="footer-brand">
 
         <a class="brand" href="#inicio">
-          <img src="imagens/logo-principal.png" alt="Ateliê Pro Rose">
+          <img src="imagens/logo-principal.webp" alt="Ateliê Pro Rose" width="900" height="600" loading="lazy" decoding="async">
         </a>
 
         <p>
@@ -945,7 +957,7 @@
             rel="noopener noreferrer"
             aria-label="Instagram"
           >
-            <img src="imagens/favicon-instagram.png" alt="">
+            <img src="imagens/favicon-instagram.png" alt="" width="48" height="48" loading="lazy" decoding="async">
           </a>
 
           <a
@@ -954,7 +966,7 @@
             rel="noopener noreferrer"
             aria-label="WhatsApp"
           >
-            <img src="imagens/favicon-whatsapp.png" alt="">
+            <img src="imagens/favicon-whatsapp.png" alt="" width="48" height="48" loading="lazy" decoding="async">
           </a>
 
         </div>
@@ -980,7 +992,7 @@
           rel="noopener noreferrer"
           class="footer-whatsapp"
         >
-          <img src="imagens/favicon-whatsapp-16x16.png" alt="">
+          <img src="imagens/favicon-whatsapp-16x16.png" alt="" width="16" height="16" loading="lazy" decoding="async">
           <span>(14) 99709-0334</span>
         </a>
 
@@ -1024,7 +1036,7 @@
     rel="noopener noreferrer"
     aria-label="Conhecer os produtos pelo WhatsApp"
   >
-    <img src="imagens/favicon-whatsapp.png" alt="">
+    <img src="imagens/favicon-whatsapp.png" alt="" width="48" height="48" loading="lazy" decoding="async">
   </a>
 
   <!-- === JAVASCRIPT === -->
